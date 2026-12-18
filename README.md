@@ -1,5 +1,9 @@
 # stable-audio
 
+<p align="center">
+  <img src="assets/logo.jpg" alt="stable-audio" width="280">
+</p>
+
 Generate music with [`stabilityai/stable-audio-3-small-music`](https://huggingface.co/stabilityai/stable-audio-3-small-music).
 Runs locally on Apple Silicon (MPS), CUDA, or CPU.
 
