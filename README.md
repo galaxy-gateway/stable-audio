@@ -12,10 +12,10 @@ Runs locally on Apple Silicon (MPS), CUDA, or CPU.
 1. **Accept the license** (required, model is gated):
    https://huggingface.co/stabilityai/stable-audio-3-small-music
 2. **HF access token** with read scope: https://huggingface.co/settings/tokens
-3. **Python 3.11 or 3.12.** Your system Python is 3.14, which `torch` /
-   `stable-audio-tools` do not yet ship wheels for. Install one:
+3. **Python 3.10.** Your system Python is 3.14, which `torch` /
+   `stable-audio-tools` do not yet ship wheels for. Install it:
    ```
-   brew install python@3.11
+   brew install python@3.10
    ```
 
 ## Setup
